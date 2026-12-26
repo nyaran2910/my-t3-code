@@ -280,6 +280,8 @@ html[data-mobile-composer-route-transition="true"]::view-transition-old(t3-mobil
   --color-foreground: var(--contrast-foreground);
   --color-background: var(--background);
   --color-message: var(--message-surface);
+  --color-dot-call: light-dark(#d9f1fc, #00334b);
+  --color-dot-call-foreground: light-dark(#10344a, #edf7fc);
   --color-message-foreground: var(--contrast-message-foreground);
   --color-message-action: var(--message-action);
   --color-message-action-foreground: var(--message-action-foreground);
